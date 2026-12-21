@@ -324,23 +324,12 @@ FRONTEND_URL=https://taskflow.example.com
 
 ## Screenshots
 
-Add dashboard screenshots here:
-
-![TaskFlow dashboard screenshot](screenshots/dashboard.png)
-
-Add task management screenshots here:
-
-![TaskFlow task management screenshot](screenshots/tasks.png)
-
-Add analytics screenshots here:
-
-![TaskFlow analytics screenshot](screenshots/analytics.png)
+Screenshots can be viewed in the project demonstration. The application can be run locally using the setup instructions above.
 
 ## Demo
 
-- Live demo: `[Add deployed application URL here]`
-- Demo video: `[Add demo video URL here]`
-- Repository: `[Add repository URL here]`
+- Repository URL: https://github.com/Adnansameer07/TaskFlow
+- Live deployment: Not currently available.
 
 ## CodeZero Usage
 
